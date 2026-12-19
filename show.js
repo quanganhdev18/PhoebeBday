@@ -96,7 +96,7 @@ function scene(n){
 const puppets=Array.from(document.querySelectorAll('.actor'),(root,index)=>{
  const all=s=>Array.from(root.querySelectorAll(s))
  return {root,dir:index?-1:1,body:root.querySelector('.bob'),head:root.querySelector('.face'),
-  eyes:all('.pupil'),arms:all('.arm'),elbows:all('.elbow'),wrists:all('.wrist'),legs:all('.leg'),strings:all('.ropes path')}
+  eyes:all('.pupil'),irises:all('.iris'),arms:all('.arm'),elbows:all('.elbow'),wrists:all('.wrist'),legs:all('.leg'),strings:all('.ropes path')}
 })
 const pose=(el,t)=>el.setAttribute('transform',t)
 const rad=Math.PI/180
@@ -110,7 +110,8 @@ function perform(p,t){
  const faceAngle=nod
  pose(p.body,'translate('+shift+' '+lift+') rotate('+tilt+' 150 275)')
  pose(p.head,'rotate('+faceAngle+' 0 63)')
- const blink=(t+(d<0?.7:0))%3.2
+ for(const iris of p.irises)pose(iris,'translate('+d*1.6+' 0)')
+ const blink=(t+.45+(d<0?.7:0))%3.2
  for(const eye of p.eyes)pose(eye,'scale(1 '+(blink<.16?.1+Math.abs(blink-.08)*11:1)+')')
  function string(i,x,y){
   const a=tilt*rad

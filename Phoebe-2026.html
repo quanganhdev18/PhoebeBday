@@ -291,17 +291,76 @@ function garden(reverse){
  many(9,i=>at(i*69+17,184+i*41%81,1.1+i%3*.33,flower(colors[(i+2)%5],i%3===0?6:11,i%3===0?'#9b4332':gold),i*63))), 'bed'+(reverse?' right':''))
 }
 $('#flowers').innerHTML=garden(false)+garden(true)
+// Draw the two portraits in the same local frame as the neck joint.
+function portrait(girl){
+ const mirror=s=>s+g('scale(-1 1)',s)
+ const pen='#251b32',peach=girl?'#ffdbbd':'#ffc18b'
+ const contour=girl?'M-84 -12C-84 46 -50 65 -11 83Q0 88 11 83C56 62 83 42 84 -12L70 -73H-70Z':
+ 'M-85 -19L-76 27L-61 54L-17 84L13 85L59 55L77 27L84 -20L64 -76H-64Z'
+ const base=path(girl?'M-88 47C-125 -38 -81 -111 -7 -110Q108 -113 99 12L86 72L44 66L-62 59Z':
+ 'M-91 22L-103 -19L-91 -65L-57 -90L71 -87L102 -43L88 26Z',pen)+
+ mirror(oval(84,10,14,20,peach,'stroke="#452439" stroke-width="3"')+line('M87 3Q96 -1 88 16','#d57860',3))+
+ path(contour,peach,'stroke="#412337" stroke-width="3.5"')
+ const shade=girl?path('M-80 -15Q-79 48 -9 82Q-61 47 -60 -14Z','#ffb593')+
+ path('M-68 -36Q-13 -19 53 -55L66 -9L44 -34Q10 -4 -68 -12Z','#f6a888'):
+ path('M-82 -16L-74 26L-59 53L-16 82L10 83L-30 60L-52 32L-46 26L-67 16L-64 -17Z','#db7658')+
+ path('M-60 53L-18 82L-42 56L-56 37Z M-74 21L-48 33L-67 32Z M-68 -18L-9 -6L-15 6L-55 -1Z','#904454')+
+ path('M-69 -32L-20 -13L-24 -28L23 -12L18 -32L70 -6L65 -58L-70 -64Z','#e78b5e')+
+ many(5,i=>line('M'+(-62+i*4)+' '+(36+2*i)+'l-4 7','#6f3342',1.6))+
+ path('M57 29L74 19L60 41L34 61Z','#ffe1a3')
+ const iris=girl?
+ oval(0,0,14,19,pen)+oval(0,2,11.5,15,'#744877')+oval(0,8,10,8,'#c886af')+
+ oval(0,-2,7.4,13,'#261a38')+oval(-5,-7,5.6,6.3,'white')+oval(6,1,2.7,3,'white')+
+ at(-3,10,.4,sparkle)+oval(7,10,1.8,1.8,ivory):
+ oval(0,0,11,13,pen)+oval(0,1,8.6,10,'#247574')+oval(0,6,7,4,'#86cba3')+
+ oval(0,-1,5,9,pen)+oval(-4,-4,3.5,3.5,'white')
+ const eyeShape=girl?'M-21 5C-20 -17 5 -25 19 -10Q22 14 4 17Q-13 18 -21 5Z':
+ 'M-21 2L-1 -7L22 -10Q18 10 3 11Q-11 11 -21 2Z'
+ const lid=girl?
+ path('M-22 5C-20 -14 1 -26 17 -16L25 -21L22 -14L29 -16L22 -8L29 -8L19 0Q17 -15 4 -14Q-13 -15 -22 5Z',pen)+
+ line('M-14 13Q5 23 19 7M15 12L19 15M11 15L14 18',pen,1.7):
+ path('M-22 4L-18 -3L0 -11L25 -13L20 -6L-2 -4Z',pen)+
+ line('M-14 7Q6 17 19 4M10 13L21 9',pen,2)
+ function eye(side){
+  const id=(girl?'violet':'jade')+(side>0?'R':'L')
+  const shape=path(eyeShape,'#fffdf4','transform="scale('+side+' 1)"')
+  return at(side*37,4,1,g('','<clipPath id="'+id+'">'+shape+'</clipPath>'+shape+
+    '<g clip-path="url(#'+id+')">'+g('',iris,'iris')+'</g>'+g('scale('+side+' 1)',lid),'pupil'))
+ }
+ const brows=mirror(girl?
+  path('M12 -23Q38 -44 62 -31Q42 -39 15 -19Z','#543045'):
+  path('M8 -9L13 -21L49 -36L67 -32L47 -28L22 -12Z M26 -12L58 -29L40 -15Z',pen))
+ const blush=mirror(girl?oval(49,32,18,7,'#ff9c91')+oval(58,30,4,2,'#ffe4ca')+
+  many(3,i=>line('M'+(38+i*7)+' 28l-4 7','#df6d76',1.5)):
+  many(3,i=>line('M'+(47+i*5)+' 27l-5 6','#ad5859',1.5)))
+ const glasses=mirror(path(girl?'M5 -7Q6 -16 19 -17Q51 -21 71 -14L69 7Q67 27 41 27Q10 28 7 9Z':
+  'M6 -8L69 -16L66 11L57 21L19 21L10 14Z','none','stroke="#2b2037" stroke-width="'+(girl?3.7:4.5)+'" stroke-linejoin="round"')+
+  line('M70 -9L87 -12',pen,5)+line('M60 -8L65 -12','#fff9de',2))+
+ line('M-6 0Q0 -4 6 0',pen,4)
+ const features=girl?
+ path('M0 15L-4 26L2 28Z','#ce796d')+line('M-2 26L1 27','#994558',1.5)+
+ path('M-17 42Q-4 43 0 41Q6 42 18 40Q1 64 -17 42Z','#963454')+
+ path('M-10 47Q2 43 12 46Q1 56 -10 47','#f57e88')+line('M-4 55L3 55','#fff7db',2):
+ path('M-5 2L-14 27L1 32L10 26L0 26L-2 8Z','#c56148')+
+ line('M-5 11L-12 26L-3 30M5 29L10 26M-24 42L-29 48',pen,2.3)+
+ path('M-23 45Q-1 49 25 39Q3 72 -23 45Z','#50223a')+
+ path('M-19 46Q-1 49 20 42Q9 54 -11 51Z',ivory)+line('M-5 61L7 60','#a24c49',2.5)
+ const hair=girl?
+ path('M-86 28C-116 -10 -94 -106 -16 -109Q24 -117 48 -96Q104 -83 91 8L82 50Q80 -9 45 -54Q31 -21 -15 -13Q16 -26 18 -48Q-9 -19 -60 -22L-39 -36Q-71 -27 -75 -7L-68 34L-85 6Z',pen)+
+ path('M-85 -43Q-60 -106 27 -97Q-46 -83 -85 -43 M-66 -45Q-44 -78 11 -83Q-13 -58 -66 -45 M46 -86Q84 -74 86 -32Q71 -68 46 -86','#514269')+
+ path('M-68 -60L-57 -74L-55 -68L-37 -83L-42 -74L-15 -87L-25 -77Q-50 -69 -68 -52Z','#9983a8')+
+ line('M-79 32Q-98 -13 -64 -32M-45 -19Q-3 -26 21 -64M36 -76Q67 -51 77 -9','#573c58',1.9)+
+ at(76,-52,.57,flower(ivory,6))+at(56,-65,.49,sparkle)+at(88,-21,.39,sparkle):
+ path('M-87 22L-105 -18L-100 -42L-115 -49L-94 -64L-105 -81L-68 -81L-38 -107L-36 -96L8 -118L59 -109L48 -102Q94 -97 92 -65L109 -73L99 -42L108 -28L84 19L76 -23L53 -52L61 -31L23 -53L28 -29L-9 -48L-3 -29L-44 -45L-67 -29L-76 -36Z',pen)+
+ path('M-97 -53L-61 -78L-65 -70L-27 -95L-40 -74L9 -105L45 -104L9 -91L25 -93L-23 -68L-17 -78L-56 -55L-51 -63Z M43 -90L78 -81L88 -54L67 -76Z','#37516a')+
+ path('M-83 -53L-53 -72L-57 -64L-31 -76L-48 -61L-52 -65Z M-11 -85L17 -100L0 -86Z','#79a59b')+
+ path('M-80 -28L-97 -23L-84 -14Z M55 -63L83 -44L71 -46Z','#624064')
+ return base+shade+blush+brows+eye(-1)+eye(1)+glasses+features+hair
+}
+
 function puppet(girl){
  const shirt=girl?'#166688':'#dc3643'
- const hair=girl?path('M-95 10Q-105 -109 0 -106Q111 -107 94 18Q68 -2 46 -56Q10 -16 -79 -11L-85 25Z',ink):
- path('M-95 19Q-116 -27 -97 -64L-114 -61Q-99 -81 -69 -90L-80 -99Q-47 -100 -24 -110Q46 -136 88 -83L98 -88L95 -68Q118 -44 93 14L78 -20Q49 -23 19 -61L31 -30Q-3 -34 -27 -54L-22 -35Q-62 -23 -78 -25Z',ink)
- const eye=g('',oval(0,1,6,9,ink)+oval(2,-3,2.4,2.4,'white'),'pupil')+line('M-14 -22Q0 -30 12 -23',ink,4)+oval(0,24,16,8,'#f98976')+
- path('M-32 -10Q-32 -17 -24 -17H24Q34 -17 32 -9L30 9Q29 21 13 21H-10Q-30 21 -31 7Z','#ffffff23','stroke="#312838" stroke-width="5"')+line('M-24 -3L-17 -10','#ffffffac',3)
- const head=oval(0,-6,100,99,ink)+oval(-87,14,17,19,skin)+oval(87,14,17,19,skin)+oval(0,3,87,84,skin)+hair+
- line(girl?'M-70 -52Q-49 -86 -6 -87':'M-67 -63Q-46 -84 -6 -87','#4b4150',7)+
- at(-39,6,1,eye)+at(39,6,1,eye)+line('M-7 2Q0 -3 7 2M-71 0L-90 -5M71 0L90 -5',ink,5)+
- path('M-17 41Q0 47 17 41Q14 60 0 60Q-14 60 -17 41','#822e35')+path('M-11 55Q0 48 11 55Q0 65 -11 55','#ff7976')+
- (girl?at(76,-47,.57,flower(ivory,6)): '')
+ const head=portrait(girl)
  function limb(side){
  const sleeve=path('M-19 0Q-19 -19 0 -19Q19 -19 19 0L16 55Q15 72 0 72Q-15 72 -16 55Z',shirt)+line('M-15 46H15',ivory,5)+pin
  const forearm=path('M-13 0C-13 -17 13 -17 13 0Q13 23 9 49Q0 56 -9 49Q-13 26 -13 0',skin)+at(0,0,.72,pin)
@@ -433,7 +492,9 @@ function act(p,x,y,t,walk,lean,handX,handY,weight=1){
  p.root.setAttribute('y',y)
  pose(p.body,'translate(0 0)')
  pose(p.head,page===2?'translate(0 '+lean+') rotate('+(d*2+Math.sin(t*3)*1.4)+' 0 63)':'rotate('+(d*lean+Math.sin(t*4)*3)+' 0 63)')
- for(const e of p.eyes)pose(e,'translate('+(page===2?Math.sin(t*5)*1.7:d*4)+' '+(page===2?7:4)+') scale(1 '+((t+(d<0?.65:0))%3.1<.13?.12:1)+')')
+ for(const iris of p.irises)pose(iris,'translate('+(page===2?Math.sin(t*5)*1.3:d*3)+' '+(page===2?4:1.5)+')')
+ const blink=(t+.45+(d<0?.65:0))%3.1
+ for(const eye of p.eyes)pose(eye,'scale(1 '+(blink<.16?.1+Math.abs(blink-.08)*11:1)+')')
  for(let i=0;i<2;i++){
   const side=i?1:-1
   p.strings[i].setAttribute('d','M'+(150+side*48)+' -950V65')
@@ -682,7 +743,7 @@ function scene(n){
 const puppets=Array.from(document.querySelectorAll('.actor'),(root,index)=>{
  const all=s=>Array.from(root.querySelectorAll(s))
  return {root,dir:index?-1:1,body:root.querySelector('.bob'),head:root.querySelector('.face'),
-  eyes:all('.pupil'),arms:all('.arm'),elbows:all('.elbow'),wrists:all('.wrist'),legs:all('.leg'),strings:all('.ropes path')}
+  eyes:all('.pupil'),irises:all('.iris'),arms:all('.arm'),elbows:all('.elbow'),wrists:all('.wrist'),legs:all('.leg'),strings:all('.ropes path')}
 })
 const pose=(el,t)=>el.setAttribute('transform',t)
 const rad=Math.PI/180
@@ -696,7 +757,8 @@ function perform(p,t){
  const faceAngle=nod
  pose(p.body,'translate('+shift+' '+lift+') rotate('+tilt+' 150 275)')
  pose(p.head,'rotate('+faceAngle+' 0 63)')
- const blink=(t+(d<0?.7:0))%3.2
+ for(const iris of p.irises)pose(iris,'translate('+d*1.6+' 0)')
+ const blink=(t+.45+(d<0?.7:0))%3.2
  for(const eye of p.eyes)pose(eye,'scale(1 '+(blink<.16?.1+Math.abs(blink-.08)*11:1)+')')
  function string(i,x,y){
   const a=tilt*rad

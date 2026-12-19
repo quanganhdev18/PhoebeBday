@@ -96,7 +96,9 @@ function act(p,x,y,t,walk,lean,handX,handY,weight=1){
  p.root.setAttribute('y',y)
  pose(p.body,'translate(0 0)')
  pose(p.head,page===2?'translate(0 '+lean+') rotate('+(d*2+Math.sin(t*3)*1.4)+' 0 63)':'rotate('+(d*lean+Math.sin(t*4)*3)+' 0 63)')
- for(const e of p.eyes)pose(e,'translate('+(page===2?Math.sin(t*5)*1.7:d*4)+' '+(page===2?7:4)+') scale(1 '+((t+(d<0?.65:0))%3.1<.13?.12:1)+')')
+ for(const iris of p.irises)pose(iris,'translate('+(page===2?Math.sin(t*5)*1.3:d*3)+' '+(page===2?4:1.5)+')')
+ const blink=(t+.45+(d<0?.65:0))%3.1
+ for(const eye of p.eyes)pose(eye,'scale(1 '+(blink<.16?.1+Math.abs(blink-.08)*11:1)+')')
  for(let i=0;i<2;i++){
   const side=i?1:-1
   p.strings[i].setAttribute('d','M'+(150+side*48)+' -950V65')
