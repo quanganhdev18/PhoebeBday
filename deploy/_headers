@@ -1,0 +1,6 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/track-fb05fcb18946.mp3
+  Cache-Control: public, max-age=31536000, immutable

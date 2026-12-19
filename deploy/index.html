@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy Birthday, Phoebe!</title>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#9edddd;color:#173f48;font-family:Georgia,serif}
+main{height:100vh;height:100svh;min-height:440px;overflow:hidden;position:relative;isolation:isolate;background:linear-gradient(#75cbdc,#b5e7e7 48%,#fff0c5);--size:min(1vw,1.75svh)}
+main:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.21;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23a)' opacity='.9' d='M0 0h170v170H0z'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+main>div,main>div>svg:not([class*="actor"]):not(.bed):not(.prop){position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+svg{overflow:visible}
+header{position:absolute;top:2.6%;left:3%;right:3%;display:flex;align-items:center;justify-content:flex-end;color:#fff5cf;font:bold clamp(16px,1.65vw,29px) Georgia;letter-spacing:-.04em;text-shadow:0 2px #932433}
+header span,button,nav{display:flex;align-items:center;gap:9px}
+button{cursor:pointer;border:none;justify-content:center;color:#fff9de;background:#cb3041;border-radius:99px;font:700 clamp(16px,1.32vw,24px) Arial,sans-serif;transition:transform .2s,background .2s}
+button:hover{transform:translateY(-3px);background:#ac2438}
+button:active{transform:translateY(2px)}
+button:focus-visible{outline:4px solid #193347;outline-offset:4px}
+#sound{border:1.5px solid #ffebba;background:#8e182b70;padding:9px 16px;font-size:14px}
+article,nav{position:absolute;left:50%;transform:translate(-50%,-50%);text-align:center}
+article{width:48%;top:39%}
+h1,h2{margin:0;letter-spacing:-.055em;color:#d33240;font-family:Georgia,'Times New Roman',serif;font-weight:1000;line-height:.94;paint-order:stroke fill; -webkit-text-stroke:.085em #fffae7;filter:drop-shadow(0 .045em 0 #bc814c70) drop-shadow(0 .05em .02em #43352125)}
+h1{font-size:calc(6.08 * var(--size));transform:rotate(-3deg)}
+h1 strong{display:block;color:#087367;font-size:1.43em;font-style:italic;line-height:1.07}
+h2{font-size:calc(4.2 * var(--size))}
+p{font:bold calc(1.58 * var(--size))/1.45 Georgia;margin:1em auto 0;max-width:24em;text-wrap:balance}
+nav{top:60%;gap:14px;white-space:nowrap}
+nav button{padding:.88em 1.65em;box-shadow:0 4px #982633,0 6px 9px #67442544;border:2px solid #fff6dc}
+nav .back{padding:.83em;background:#086e64;box-shadow:0 4px #16484a}
+small{display:block;font:bold 13px Arial;letter-spacing:3px;margin-bottom:1.2em;color:#12695e}
+.playing article{top:38%}
+.playing nav{top:61%}
+.enter{animation:enter .55s both}
+@keyframes enter{from{opacity:0;transform:translate(-50%,-30%) rotate(4deg)}}
+.actor,.prop,.bed{position:absolute;bottom:8%;width:calc(23 * var(--size));left:19%;transform:translateX(-50%)}
+.actor.girl{left:81%}
+.prop{bottom:3%;width:calc(18 * var(--size));left:50%}
+.bed{width:43%;bottom:-2%;left:19%}
+.bed.right{left:81%}
+.swing,.bob,.fire,.leg,.glint{transform-box:fill-box;transform-origin:50% 0;animation:sway 3s ease-in-out infinite alternate}
+.leg{animation-duration:1.15s;transform-origin:50% 10%}
+.girl .bob,.girl .leg{animation-delay:-1.2s}
+.bob{animation:bob 2.3s ease-in-out infinite alternate}
+.fire,.glint{animation:glint .67s ease-in-out infinite alternate;transform-origin:center bottom}
+@keyframes glint{to{transform:scale(.83) rotate(9deg);opacity:.73}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes bob{to{transform:translateY(-6px) rotate(1deg)}}
+#flakes i{position:absolute;top:-5%;animation:fall 4s linear forwards}
+@keyframes fall{to{transform:translate(6vw,115svh) rotate(530deg)}}
+@media(max-aspect-ratio:6/5){
+main{--size:min(1.55vw,1.36svh)}
+.actor{width:min(34vw,32svh);left:20%;bottom:6%}
+.actor.girl{left:80%}
+article,.playing article{width:81%;top:30%}
+nav,.playing nav{top:47%}
+.prop{width:min(28vw,24svh);bottom:4%}
+.bed{width:51%;bottom:0}
+p{font-size:clamp(16px,2.6vw,2.1svh)}
+h1{font-size:calc(9 * var(--size))}
+h2{font-size:calc(5.9 * var(--size))}
+header{left:5%;right:5%}
+#sound{padding:7px 10px;font-size:12px}
+small{font-size:11px;margin-bottom:9px}
+}
+@media(max-aspect-ratio:3/5){.actor{width:41vw;bottom:8%}.bed{width:63%}.prop{width:33vw}h1{font-size:11vw}h2{font-size:8vw}nav,.playing nav{top:46%}p{margin-top:.65em}}
+
+
+@media(min-aspect-ratio:6/5){
+h1{font-size:calc(5.58 * var(--size))}
+.actor{width:calc(21.6 * var(--size))}
+}
+@media(max-aspect-ratio:6/5){
+#cast{z-index:0}
+.prop{bottom:7%}
+.bed{width:44%;left:16%}
+.bed.right{left:84%}
+.actor{left:19%}
+.actor.girl{left:81%}
+header span{gap:5px}
+}
+@media(max-aspect-ratio:3/5){
+.bed{width:53%}
+.prop{bottom:6%}
+}
+@media(max-height:600px) and (min-aspect-ratio:6/5){
+nav button{font-size:14px;padding:10px 20px}
+small{margin-bottom:8px}
+}
+@media(max-aspect-ratio:6/5) and (max-height:700px){
+.playing article{top:28%}
+p{font-size:14px}
+h2{font-size:6.5vw}
+nav button{padding:10px 16px}
+}
+@media(max-aspect-ratio:6/5){.ropes{opacity:.38}}
+@keyframes arrive{from{transform:translate(-50%,130%) rotate(-15deg)}}
+.prop.arrive{animation:arrive .7s cubic-bezier(.25,1.5,.55,1)}
+@media(max-aspect-ratio:6/5){
+.ropes{opacity:.23}.prop{bottom:10%}
+.actor{left:20.5%}.actor.girl{left:79.5%}
+}
+#flakes{z-index:0}
+article,nav,header{z-index:1}
+main:after{z-index:2}
+
+header section{display:flex;gap:7px;align-items:center}
+#motion{width:40px;height:40px;background:#8e182b70;border:1.5px solid #ffebba}
+#motion:hover,#sound:hover{background:#89192c}
+@media(max-width:420px){#sound span{display:none}#sound{padding:7px}#motion{width:37px;height:37px}#sound[aria-label^="Play"]{opacity:.7}}
+aside{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+aside i{position:absolute;top:0;bottom:0;width:51%;background:repeating-linear-gradient(90deg,#981930,#e73747 5%,#fc504a 9%,#aa1632 15%);border-right:8px double #ffc849;animation:openStage 1.65s cubic-bezier(.6,.03,.22,1) both}
+aside i+i{right:0;scale:-1 1}
+@keyframes openStage{to{transform:translateX(-105%)}}
+.actor .bob,.actor .leg,.actor .face{animation:none;transform-box:view-box;transform-origin:0 0}
+.paused *{animation-play-state:paused!important}
+.paused aside,.paused #flakes{display:none}
+.paused .enter,.paused .arrive{animation:none}
+main[data-act="4"] .prop ellipse{animation:twinkle 1.3s alternate infinite}
+@keyframes twinkle{to{fill:#fff9af;filter:drop-shadow(0 0 5px gold)}}
+main[data-act="5"] .prop .glint{transform-origin:center;animation:explode 1.8s infinite}
+main[data-act="5"] .prop>g>g:nth-child(2) .glint{animation-delay:-.9s}
+@keyframes explode{0%{opacity:0;transform:scale(.04)}20%{opacity:1}85%,100%{transform:scale(1.15);opacity:0}}
+.interaction .prop{display:none}
+#cast .duet{position:absolute;inset:auto auto 1% 50%;width:min(98vw,94svh);height:auto;transform:translateX(-50%)}
+.duet .actor,.duet .actor.girl{transform:none;width:300px;height:495px}
+.interaction article{top:30%;width:68%}
+.interaction h2{font-size:min(4vw,6.2svh)}
+.interaction p{max-width:35em;margin:.55em auto 0;font-size:min(1.65vw,2.55svh);line-height:1.3}
+.interaction small{margin-bottom:.65em}
+.interaction nav{top:93%}
+.interaction .bed{width:32%;left:10%}
+.interaction .bed.right{left:90%}
+.duet .fire{animation:none}
+.duet .ropes{opacity:.45}
+@media(max-aspect-ratio:6/5){
+ #cast .duet{width:min(109vw,82svh);bottom:2%}
+ .interaction article{width:86%;top:27%}
+ .interaction p{font-size:clamp(14px,3.9vw,2.2svh);max-width:26em}
+ .interaction h2{font-size:min(7.8vw,5svh)}
+ .interaction nav{top:93%}
+}
+@media(max-aspect-ratio:2/3){
+ #cast .duet{bottom:12%;width:116vw}
+ .interaction article{top:28%}
+ .interaction nav{top:91%}
+}
+.breath path{stroke-dasharray:10 8}
+.support{opacity:0}
+main[data-act="2"] .wrist{display:none}
+/* Comic notes and phone layout */
+#jokes{z-index:1}
+.sticker{position:absolute;top:0;left:0;z-index:1;white-space:nowrap}
+.sticker span{display:block;background:#ffdc55;color:#302338;padding:.24em .64em .28em;border:2px solid #382738;border-radius:46% 54% 43% 50% / 53% 46% 54% 47%;box-shadow:2px 3px 0 #382738;outline:2px solid #fff9e5;font:italic 900 clamp(15px,min(1.75vw,2.9svh),29px)/1.1 'Trebuchet MS',Arial,sans-serif;transform:rotate(-5deg);animation:pop .46s cubic-bezier(.25,1.7,.5,1)}
+.s1 span{background:#ffadc0;transform:rotate(5deg)}
+.sticker span:before,.sticker span:after{content:'';position:absolute;left:-13px;top:6%;width:8px;height:3px;border-radius:4px;background:#382738;transform:rotate(33deg)}
+.sticker span:after{top:42%;left:-16px;transform:rotate(5deg)}
+.s1 span:after,.s1 span:before{left:auto;right:-13px;transform:rotate(-28deg)}
+.s1 span:after{right:-16px;transform:rotate(-5deg)}
+[data-act="5"] .sticker span{font-size:clamp(20px,3.6svh,38px)}
+[data-act="2"] .sticker span,[data-act="3"] .sticker span{transform:rotate(-2deg);border-radius:20px}
+@keyframes pop{from{scale:.35;rotate:-14deg}to{scale:1;rotate:0deg}}
+.paused .sticker span{animation:none}
+header{top:max(2.6%,env(safe-area-inset-top));right:max(3%,env(safe-area-inset-right))}
+button{touch-action:manipulation;min-height:44px;min-width:44px}
+main{min-height:0;height:100dvh}
+@media(min-aspect-ratio:6/5){
+ .interaction article{top:28.5%}
+ .interaction p{max-width:39em}
+ main:not(.interaction) .actor{width:min(21.6vw,34svh)}
+}
+@media(max-aspect-ratio:6/5){
+ .sticker span{font-size:clamp(14px,3.8vw,20px)}
+ .playing:not(.interaction) nav,.interaction nav{top:calc(100% - max(45px,env(safe-area-inset-bottom) + 30px))}
+ .playing:not(.interaction) .actor{bottom:14%;width:min(38vw,23svh)}
+ .playing:not(.interaction) .prop{bottom:16%;width:min(28vw,20svh)}
+ .playing:not(.interaction) article{top:27%;width:87%}
+ .playing:not(.interaction) p{font-size:clamp(14px,3.9vw,2.25svh);line-height:1.3;margin-top:.6em}
+ .playing:not(.interaction) h2{font-size:min(7.6vw,5svh)}
+ [data-act="4"] .sticker span{font-size:clamp(12px,3.45vw,19px)}
+ [data-act="4"] .sticker{max-width:42vw}
+ main[data-act="0"] .actor{width:min(39vw,23svh);bottom:5%}
+ [data-act="0"] nav{top:44%}
+ #cast .duet{width:min(113vw,76svh);bottom:11%}
+ .interaction article{top:26%}
+ #sound span{display:none}
+ #sound{width:44px;height:44px}
+}
+@media(max-width:600px),(max-height:480px){
+ main:after{display:none}
+ .ropes,.duet .ropes{opacity:.21}
+ nav button{padding:10px 17px}
+ nav .back{padding:10px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .interaction article{top:28%;width:76%}
+ .interaction h2{font-size:5.5svh}
+ .interaction small{display:none}
+ .interaction p{font-size:clamp(12px,3svh,15px);margin-top:4px;max-width:48em}
+ #cast .duet{width:84svh;bottom:0}
+ .interaction nav{top:auto;bottom:max(8px,env(safe-area-inset-bottom));right:max(4%,env(safe-area-inset-right));left:auto;transform:none;gap:7px}
+ .sticker span{font-size:13px}
+ main:not(.interaction) .actor{width:31svh;bottom:6%}
+ .playing:not(.interaction) p{font-size:clamp(12px,3svh,15px);line-height:1.2}
+ .playing:not(.interaction) nav{top:65%}
+ .playing:not(.interaction) article{top:37%}
+ .playing:not(.interaction) small{display:none}
+ .prop{width:29svh;bottom:1%}
+}
+@media(max-aspect-ratio:2/3){
+ #cast .duet{bottom:clamp(11%,calc(31% - 34vw),17%)}
+ .interaction article{top:27%}
+ .playing:not(.interaction) .actor{width:min(36vw,22svh)}
+ [data-act="0"] article{top:28%}
+}
+@media(max-aspect-ratio:6/5) and (max-height:620px){
+ .playing:not(.interaction) article{top:25%}
+ .playing:not(.interaction) .actor{width:20svh;bottom:15%}
+ .playing p{font-size:13px}
+ [data-act="0"] h1{font-size:min(11vw,6.9svh)}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .bed{width:34%}
+ .interaction .bed{width:26%}
+ .playing:not(.interaction) .actor{bottom:4%}
+}
+@media(min-aspect-ratio:6/5) and (min-height:481px){
+ #cast .duet{width:min(96vw,91svh)}
+}
+@media(prefers-reduced-motion:reduce){.sticker span{animation:none}}
+</style>
+<main>
+<div id="sky"></div>
+<div id="wings"></div>
+<div id="cast"></div>
+<div id="jokes"></div>
+<div id="flowers"></div>
+<div id="valance"></div>
+<header>
+<section><button id="motion" aria-label="Pause animation"></button><button id="sound" aria-label="Play The Show by Lenka"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3v12a4 3.4 0 1 0 2 3V8l9-2v7a4 3.4 0 1 0 2 3V1Z"/></svg><span>Music off</span></button></section></header><aside aria-hidden="true"><i></i><i></i></aside>
+<article aria-live="polite"></article>
+<nav></nav>
+<div id="flakes"></div>
+<audio src="track-fb05fcb18946.mp3" loop preload="none"></audio>
+</main>
+<script>const $=s=>document.querySelector(s)
+const red='#e83c47',gold='#ffbf32',ivory='#fff8da',green='#107a65',ink='#272338',skin='#ffbd8b'
+const many=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const oval=(x,y,r,h,c,a='')=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${h}" fill="${c}" ${a}/>`
+const path=(d,c,a='')=>`<path d="${d}" fill="${c}" ${a}/>`
+const line=(d,c,w=2)=>path(d,'none',`stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`)
+const g=(t,s,cl='')=>`<g transform="${t}" class="${cl}">${s}</g>`
+const at=(x,y,s,c,r=0)=>g(`translate(${x} ${y}) rotate(${r}) scale(${s})`,c)
+const paper=s=>`<g style="filter:drop-shadow(1px 4px 2px #45252438)">${s}</g>`
+const svg=(w,h,s,cl='')=>`<svg aria-hidden="true" viewBox="0 0 ${w} ${h}" class="${cl}" preserveAspectRatio="none">${s}</svg>`
+const star=path('M0 -25L7 -8 25 -7 11 5 15 23 0 13 -16 23 -12 5 -25 -7 -7 -9Z',gold)+path('M0 -25L0 0 -25 -7 -7 -9Z M0 0L15 23 11 5 25 -7Z','#ffe276')
+const sparkle=path('M0 -16Q2 -2 12 0Q2 2 0 16Q-2 2 -12 0Q-2 -2 0 -16',ivory)
+const cloud=path('M0 0Q-9 -34 34 -35C33 -85 96 -94 113 -52C149 -79 182 -55 182 -28Q224 -32 230 0Z','#fffbe7')
+const both=s=>s+g('translate(1400 0) scale(-1 1)',s)
+const curtain=path('M0 0H192Q184 238 69 469Q133 577 153 820H0Z','#ae1c39')+
+path('M0 0H157Q146 254 52 461Q100 577 113 820H0Z','#dd3044')+
+path('M12 0H98Q113 204 32 444Q66 667 52 820H10Q36 623 9 459Q63 253 12 0','#fa5353')+
+line('M192 0Q184 238 69 469Q133 577 153 820','#f1a638',9)+line('M184 0Q176 238 61 469Q125 577 145 820',ivory,3)+
+path('M0 442L85 462 76 490 0 468Z',gold)+line('M76 477Q120 476 100 548',gold,6)+oval(100,542,10,11,gold)+path('M100 544L78 597Q101 607 120 599Z',gold)
+const swag=path('M0 0H1400V85 Q1170 193 950 87 Q700 170 450 87 Q230 193 0 85Z','#a42037','stroke="#fabc43" stroke-width="9"')+
+path('M0 0H1400V70 Q1170 180 950 73 Q700 155 450 73 Q230 180 0 70Z','#e43546')+
+both(path('M0 0Q228 161 450 51Q223 201 0 50 M450 51Q561 105 700 84V105Q568 107 450 51','#bb203b')+path('M0 0Q216 110 437 25Q212 134 0 0','#ff6156'))+
+path('M450 25Q700 83 950 25Q700 119 450 25','#fa504f')
+function scenery(){
+ const narrow=matchMedia('(max-aspect-ratio:6/5)').matches
+ const k=narrow?0.69:1
+ const hang=both([[245,218,1.22],[358,162,.7],[484,198,.85],[590,146,.48]].map(([x,y,s],i)=>at(x,0,1,g('',line('M0 0V'+y,'#92623e',1.6)+paper(at(0,y,s,star,i%2?12:-9)),'swing'))).join(''))
+ $('#valance').innerHTML=svg(1400,800,g('scale(1 '+k+')',paper(swag)))
+ $('#wings').innerHTML=svg(1400,800,paper(both(g('scale('+(narrow?.54:1)+' 1)',curtain))))
+ $('#sky').innerHTML=svg(1400,800,
+ paper(at(65,333,1.15,cloud)+at(1070,286,1.12,cloud)+at(320,540,.75,cloud)+at(924,522,.73,cloud)+at(570,705,1.6,cloud))+
+ many(81,i=>at(80+i*337%1250,120+i*193%620,.4+i%4*.18,i%4?path('M-3 -8H3V7H-3Z',[red,gold,green,'#f28c9f',ivory][i%5]):g('',sparkle,'glint'),i*137))+
+ g('scale(1 '+k+')',hang))
+}
+scenery()
+window.addEventListener('resize',scenery)
+const pin=oval(0,0,7,7,'#ba6c32')+oval(0,-1,5,5,'#ffdc84')+oval(-1,-2,2,2,ivory)
+function flower(c,n=9,center=gold){
+ return many(n,i=>g('rotate('+360*i/n+')',oval(0,-20,n<8?15:10,20,c)+path('M0 -37Q11 -15 0 0','#fff5d83d')))+oval(0,0,13,13,center)+many(7,i=>g('rotate('+i*51+')',oval(0,-8,1.7,2,ivory)))
+}
+const leaf=path('M0 0Q-38 -35 0 -85Q35 -39 0 0',green)+path('M0 0Q-38 -35 0 -85','#44a673')
+const tulip=path('M0 0Q-34 -2 -25 -53L-10 -40 0 -59 12 -40 26 -52Q32 -5 0 0',red)+path('M0 0Q-28 -3 -25 -53Q9 -27 0 0','#ff7165')
+function garden(reverse){
+ const colors=reverse?['#ff928b',gold,ivory,'#ea426b','#b090ec']:['#ec5053',ivory,gold,'#fc86a7','#9390ee']
+ return svg(600,255,paper(many(28,i=>at(i*21,246-i*37%64,1.1+i%4*.34,leaf,i*43%133-66))+
+ many(6,i=>at(50+i*94,80+i*73%98,1.24,line('M0 0V128',green,5)+(i%3===1?tulip:flower(colors[i%5],i%2?7:12,'#e98025')),i%2?16:-12))+
+ many(19,i=>at(i*32,262,1+i%3*.43,leaf,i*37%120-60))+
+ many(9,i=>at(i*69+17,184+i*41%81,1.1+i%3*.33,flower(colors[(i+2)%5],i%3===0?6:11,i%3===0?'#9b4332':gold),i*63))), 'bed'+(reverse?' right':''))
+}
+$('#flowers').innerHTML=garden(false)+garden(true)
+function puppet(girl){
+ const shirt=girl?'#166688':'#dc3643'
+ const hair=girl?path('M-95 10Q-105 -109 0 -106Q111 -107 94 18Q68 -2 46 -56Q10 -16 -79 -11L-85 25Z',ink):
+ path('M-95 19Q-116 -27 -97 -64L-114 -61Q-99 -81 -69 -90L-80 -99Q-47 -100 -24 -110Q46 -136 88 -83L98 -88L95 -68Q118 -44 93 14L78 -20Q49 -23 19 -61L31 -30Q-3 -34 -27 -54L-22 -35Q-62 -23 -78 -25Z',ink)
+ const eye=g('',oval(0,1,6,9,ink)+oval(2,-3,2.4,2.4,'white'),'pupil')+line('M-14 -22Q0 -30 12 -23',ink,4)+oval(0,24,16,8,'#f98976')+
+ path('M-32 -10Q-32 -17 -24 -17H24Q34 -17 32 -9L30 9Q29 21 13 21H-10Q-30 21 -31 7Z','#ffffff23','stroke="#312838" stroke-width="5"')+line('M-24 -3L-17 -10','#ffffffac',3)
+ const head=oval(0,-6,100,99,ink)+oval(-87,14,17,19,skin)+oval(87,14,17,19,skin)+oval(0,3,87,84,skin)+hair+
+ line(girl?'M-70 -52Q-49 -86 -6 -87':'M-67 -63Q-46 -84 -6 -87','#4b4150',7)+
+ at(-39,6,1,eye)+at(39,6,1,eye)+line('M-7 2Q0 -3 7 2M-71 0L-90 -5M71 0L90 -5',ink,5)+
+ path('M-17 41Q0 47 17 41Q14 60 0 60Q-14 60 -17 41','#822e35')+path('M-11 55Q0 48 11 55Q0 65 -11 55','#ff7976')+
+ (girl?at(76,-47,.57,flower(ivory,6)): '')
+ function limb(side){
+ const sleeve=path('M-19 0Q-19 -19 0 -19Q19 -19 19 0L16 55Q15 72 0 72Q-15 72 -16 55Z',shirt)+line('M-15 46H15',ivory,5)+pin
+ const forearm=path('M-13 0C-13 -17 13 -17 13 0Q13 23 9 49Q0 56 -9 49Q-13 26 -13 0',skin)+at(0,0,.72,pin)
+ const palm=path('M-9 -2Q-8 -8 8 -2L11 6Q13 15 10 22Q7 28 -4 26Q-11 25 -12 16L-12 12Q-18 15 -18 10Q-17 4 -9 -2Z',skin)+
+ line('M-5 21L-5 25M2 22L2 26M-12 12L-8 8','#e39269',1.5)
+ const support=path('M-9 -4Q-10 -10 1 -9L13 -10Q17 -21 25 -20Q31 -18 24 -10L38 -10Q47 -10 46 -4Q45 4 31 7L6 10Q-8 11 -9 -4Z',skin)+line('M31 -4H44M29 1H41','#dc9065',1.5)
+ const hand=g('translate(0 49)',g('scale('+side+' 1)',palm,'relaxed')+g('scale('+side+' 1) rotate(90)',support,'support'),'wrist')
+ return g('translate('+side*51+' 258)',sleeve+g('translate(0 58)',forearm+hand,'elbow'),'arm')
+ }
+ const leg=path('M-21 0H21V98H-21Z',girl?ivory:'#26465b')+at(0,54,.85,pin)+path('M-21 91Q-6 86 21 92Q42 96 37 115H-21Z',girl?red:'#673538')+line('M-21 115H37',ivory,7)
+ const torso=path('M-37 224Q-72 230 -60 278L-63 359Q0 376 63 359L60 278Q72 230 37 224Z',shirt)+
+ path('M-34 223Q0 281 34 223',ivory)+path('M-24 222Q0 263 24 222',skin)+
+ (girl?path('M-55 320L-89 388Q0 411 89 388L55 320Z','#124967')+many(5,i=>at(-62+31*i,375,.24,flower(ivory,6)))+at(28,279,.4,flower(ivory,6)):
+ line('M-60 337Q0 348 60 337',ivory,8)+at(30,277,.53,star))
+ const braid=girl?many(7,i=>oval(80+i%2*9,196+17*i,18-i,19,ink))+at(83,305,.42,flower(red,6)):''
+ const ropes=[[-52,60],[52,60],[-116,girl?350:303],[116,girl?303:350]].map(([x,y])=>line('M'+(150+x)+' -700V'+y,'#79533e99',1.8)).join('')
+ return svg(300,495,g('',ropes,'ropes')+paper(g('',g('translate(150 0)',
+ [-1,1].map(i=>g('translate('+i*32+' 351) scale('+i+' 1) rotate(-6)',g('',leg,'leg'))).join('')+
+ torso+limb(-1)+limb(1)+braid+at(0,136,1,g('',head,'face'),girl?-6:6)),'bob')),'actor '+(girl?'girl':'boy'))
+}
+const cake=oval(150,213,143,19,'#187c7d')+oval(150,206,143,18,ivory)+
+ path('M37 98H263V194Q150 223 37 194Z','#ef777a')+line('M37 165Q150 191 263 165','#ffe5a6',17)+
+ path('M37 97Q150 66 263 97V130Q248 158 229 133Q213 174 190 137Q168 162 149 137Q128 168 108 137Q82 171 69 132Q50 152 37 130Z',ivory)+
+ many(5,i=>at(62+44*i,98-(i%2)*5,1,oval(0,0,15,15,red)+at(0,-13,.35,star)))+
+ many(3,i=>at(103+i*47,82,1,line('M0 0V-43',[green,red,green][i],13)+many(3,j=>line('M-5 '+(-j*12)+'l10 -6',ivory,4))+g('',path('M0 -52Q-17 -54 0 -84Q17 -54 0 -52',gold)+oval(0,-61,4,8,ivory),'fire')))
+$('#cast').innerHTML=puppet(false)+puppet(true)+svg(300,235,paper(cake),'prop')
+const gift=path('M-62 0H62V-96H-62Z',red)+path('M-70 -75H70V-106H-70Z','#ff6253')+path('M-10 0V-105H10V0Z',gold)+line('M0 -105C-85 -110 -40 -180 0 -105C40 -180 85 -110 0 -105',gold,10)
+const tree=path('M-14 0V-50H14V0Z','#95512f')+many(3,i=>at(0,-24-i*44,1-i*.15,path('M-83 0L0 -110 83 0Q0 20 -83 0',i%2?'#209768':'#09705c')+line('M-55 -28Q0 -3 47 -42',ivory,5)+oval(-39,-21,10,10,red)+oval(21,-26,10,10,gold)))+at(0,-191,.9,star)
+const burst=many(14,i=>g('rotate('+i*360/14+')',line('M0 -25V-65',i%2?red:gold,7)+oval(0,-77,4,4,green)))
+const props=[cake,'','','',at(137,224,1,tree)+at(225,228,.68,gift),at(80,100,.93,g('',burst,'glint'))+at(215,70,.84,g('',burst,'glint'))+'<text x="150" y="186" text-anchor="middle" font-family="Georgia" font-size="98" font-weight="bold" fill="#d33240" stroke="#fff8da" stroke-width="9" paint-order="stroke">2027</text>']
+
+
+
+</script><script>// Both actors share one coordinate system during handoffs.
+const duet=document.createElementNS('http://www.w3.org/2000/svg','svg')
+duet.setAttribute('viewBox','0 0 900 510')
+duet.setAttribute('class','duet')
+duet.setAttribute('aria-hidden','true')
+const ease=(t,a,b)=>{const u=Math.max(0,Math.min(1,(t-a)/(b-a)));return u*u*(3-2*u)}
+const mix=(a,b,u)=>a+(b-a)*u
+const box=(x,y,w,h,r,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function handset(d){
+ // The thumbs sit behind the case, with the fingers wrapped over its back.
+ const pair=draw=>[-1,1].map(side=>g('scale('+side+' 1)',draw())).join('')
+ const thumbs=pair(()=>g('translate(43 19)',g('',
+  path('M-8 5Q-15 -9 -12 -23Q-10 -33 -3 -32Q5 -31 5 -21L9 3Z',skin)+
+  line('M-7 -23L-7 -18','#ffdab3',4),'thumb')))
+ const fingers=pair(()=>path('M55 34Q49 44 34 42L27 15Q30 8 40 7Q51 7 53 17Z',skin)+
+  many(3,j=>{
+   const y=10+j*10
+   return line('M39 '+(y+2)+'L'+(13+j*4)+' '+(y-2),'#df9066',10)+
+    line('M39 '+y+'L'+(13+j*4)+' '+(y-3),skin,10)
+  })+line('M38 38L26 37',skin,8))
+ const camera=box(-28,-46,23,34,8,ink)+many(2,j=>oval(-16.5,-37+j*16,6,6,'#566279')+
+  oval(-16.5,-37+j*16,4,4,'#171f36')+oval(-18,-39+j*16,1.6,1.6,ivory))+oval(2,-36,3.6,3.6,ivory)
+ const shell=box(-35,-53,70,108,11,ink)+box(-32,-50,64,101,9,d===1?'#39878a':'#ad83c7')+
+  line('M-27 -3V-8M28 -39V-15','#ffffff80',2)+camera+
+  (d===1?at(13,-13,.43,star):at(13,-13,.32,flower(ivory,6)))
+ return g('',thumbs+shell+fingers,'mobile')
+}
+// Work from the two grip points back to the shoulders, elbows facing out.
+function holdPhone(p,phone,x,px,py,angle,taps){
+ const a=angle*rad
+ phone.querySelectorAll('.thumb').forEach((thumb,i)=>{
+  const side=i?1:-1
+  const press=taps[i]
+  pose(thumb,'rotate('+(3-36*press)+') translate(0 '+(3*press)+')')
+  const dx=side*(px-x+side*46*Math.cos(a)-28*Math.sin(a))-51
+  const dy=py+28*Math.cos(a)+side*46*Math.sin(a)-258
+  const bend=-Math.acos(Math.max(-1,Math.min(1,(dx*dx+dy*dy-58*58-49*49)/(2*58*49))))
+  const angleAtShoulder=Math.atan2(dx,dy)-Math.atan2(49*Math.sin(bend),58+49*Math.cos(bend))
+  bendArm(p,i,angleAtShoulder/rad,bend/rad,0)
+ })
+ pose(phone,'translate('+px+' '+py+') rotate('+angle+')')
+}
+const bouquet=many(5,i=>g('rotate('+(i-2)*19+')',line('M0 0V-95',green,5)+at(0,-95,.69,flower([red,gold,ivory,'#ec5984','#a78ced'][i],8))))
+const surprise=g('',g('',bouquet,'bouquet')+box(-65,-88,130,90,5,red)+box(-11,-88,22,90,1,gold)+
+ g('',box(-71,-106,142,26,4,'#ff7660')+box(-12,-106,24,26,2,gold)+line('M0 -106C-85 -110 -40 -180 0 -106C40 -180 85 -110 0 -106',gold,10),'lid'),'parcel')
+const lines=['Happy birthday!','Thank you!','Cake later?','Save me a slice!']
+function setupAction(n){
+ const active=n>=1&&n<=3
+ $('main').classList.toggle('interaction',active)
+ for(const p of puppets){
+  $('#cast').prepend(p.root)
+  p.root.removeAttribute('width');p.root.removeAttribute('height');p.root.removeAttribute('x')
+  p.root.removeAttribute('y')
+ }
+ duet.remove()
+ if(!active)return
+ duet.innerHTML=''
+ $('#cast').append(duet)
+ for(const p of puppets){p.root.setAttribute('width',300);p.root.setAttribute('height',495);duet.append(p.root)}
+ const item=n===1?at(-75,-114,.5,cake)+g('',many(3,i=>line('M'+(-24+i*24)+' -97q-14 -15 0 -30t0 -26','#fffdf2',5)),'steam'):surprise
+ const chats=lines.map((s,i)=>g('',box(-125,-25,250,50,24,i%2?'#126a64':'#bd3546')+
+ path(i%2?'M91 17L129 32 111 6Z':'M-91 17L-129 32 -111 6Z',i%2?'#126a64':'#bd3546')+
+ `<text y="8" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="26" fill="white">${s}</text>`,'chat')).join('')
+ duet.insertAdjacentHTML('beforeend',paper(n===2?handset(1)+handset(-1)+chats+
+ g('',box(-44,-20,88,40,20,ivory)+many(3,i=>oval(i*22-22,0,6,6,green)),'typing'):g('',item,'carried')+(n===1?g('',many(3,i=>line('M0 '+(i*6)+'q-26 -6 -56 '+(i*7-8),ivory,3)),'breath'):'')+
+ many(7,()=>g('',star,'reward'))))
+}
+// Angles are measured outwards from vertical in each shoulder's local frame.
+function bendArm(p,i,upper,lower,wrist){
+ const side=i?1:-1
+ pose(p.arms[i],'translate('+side*51+' 258) rotate('+(-side*upper)+')')
+ pose(p.elbows[i],'translate(0 58) rotate('+(-side*lower)+')')
+ pose(p.wrists[i],'translate(0 49) rotate('+(-side*wrist)+')')
+ const a=upper*rad,b=(upper+lower)*rad
+ const x=150+side*(51+58*Math.sin(a)+49*Math.sin(b))
+ const y=258+58*Math.cos(a)+49*Math.cos(b)
+ p.strings[i+2].setAttribute('d','M'+x+' -950V'+y)
+}
+// Solve for the wrist, keeping the palm level under the plate or box.
+// Interpolate joint angles so a released arm rests outside the torso.
+function reach(p,i,x,y,weight,sway){
+ const side=i?1:-1,dx=x*side-51,dy=y-258
+ const bend=Math.acos(Math.max(-1,Math.min(1,(dx*dx+dy*dy-58*58-49*49)/(2*58*49))))
+ const angle=Math.atan2(dx,dy)-Math.atan2(49*Math.sin(bend),58+49*Math.cos(bend))
+ const upper=angle/rad,lower=bend/rad
+ const wristGroup=p.wrists[i]
+ const grip=ease(weight,.45,.93)
+ wristGroup.firstElementChild.style.opacity=1-grip
+ wristGroup.lastElementChild.style.opacity=grip
+ const wrist=Math.max(-23,Math.min(23,90-upper-lower))
+ bendArm(p,i,mix(14+sway,upper,weight),mix(13,lower,weight),weight*wrist)
+}
+function act(p,x,y,t,walk,lean,handX,handY,weight=1){
+ const d=p.dir,s=Math.sin(t*9)
+ p.root.setAttribute('x',x-150)
+ p.root.setAttribute('y',y)
+ pose(p.body,'translate(0 0)')
+ pose(p.head,page===2?'translate(0 '+lean+') rotate('+(d*2+Math.sin(t*3)*1.4)+' 0 63)':'rotate('+(d*lean+Math.sin(t*4)*3)+' 0 63)')
+ for(const e of p.eyes)pose(e,'translate('+(page===2?Math.sin(t*5)*1.7:d*4)+' '+(page===2?7:4)+') scale(1 '+((t+(d<0?.65:0))%3.1<.13?.12:1)+')')
+ for(let i=0;i<2;i++){
+  const side=i?1:-1
+  p.strings[i].setAttribute('d','M'+(150+side*48)+' -950V65')
+  pose(p.legs[i],'rotate('+(side*s*walk*25-5)+')')
+  if(page===2)continue
+  if(side===d)reach(p,i,handX-x,handY-y,weight,walk*s*7)
+  else bendArm(p,i,13+walk*s*8,12+Math.sin(t*4)*4,4)
+ }
+}
+function exchange(t){
+ const isCake=page===1
+ const approach=ease(t,.5,4),release=ease(t,5.1,6.35),retreat=ease(t,6.35,8.9)
+ const walk=Math.sin(Math.PI*approach)+Math.sin(Math.PI*retreat)
+ const bob=-Math.abs(Math.sin(t*9))*walk*12
+ const left=170+108*approach-72*retreat,right=730-108*approach+48*retreat
+ const blow=isCake?ease(t,7,7.9)-ease(t,8.6,9.4):0
+ const cx=left+172+120*retreat-13*blow
+ const cy=328-33*ease(t,0,1.4)+bob+13*ease(t,6,8)+Math.sin(t*3)*3
+ const take=ease(t,2.65,4)
+ const base=cy+(isCake?9:10)
+ act(puppets[0],left,bob,t,walk,5,left+109,base,1-release)
+ act(puppets[1],right,bob,t,walk,6+blow*10,right-109-13*blow,base,take)
+ pose($('.carried'),'translate('+cx+' '+cy+')')
+ if(isCake){
+  duet.querySelectorAll('.fire').forEach((el,i)=>{
+   const k=1-ease(t,7.9-i*.16,8.33-i*.16)
+   pose(el,'translate(0 -52) rotate('+(-blow*42)+') scale('+k+') translate(0 52)')
+   el.style.transformOrigin='0 0'
+   el.style.transformBox='view-box'
+  })
+  const girl=puppets[1]
+  if(blow>.1)for(const eye of girl.eyes)pose(eye,'scale(1 .1)')
+  const breath=$('.breath')
+  breath.style.opacity=blow
+  pose(breath,'translate('+(cx+74)+' '+(cy-116)+')')
+  for(const wind of breath.children)wind.setAttribute('stroke-dashoffset',t*110)
+  const steam=$('.steam')
+  steam.style.opacity=ease(t,8.15,8.48)-ease(t,8.6,9.7)
+  pose(steam,'translate('+(-20*(t-8))+' '+(-25*(t-8))+')')
+ }else{
+  const open=ease(t,7.4,8.55)
+  const fall=ease(t,8,9.2)
+  pose($('.lid'),'translate('+(-72*open-25*fall)+' '+(-75*open+202*fall)+') rotate('+(-22*open-35*fall)+')')
+  $('.lid').style.opacity=1-ease(t,8.35,9.15)
+  const bloom=ease(t,8,9.35)
+  pose($('.bouquet'),'translate(0 -70) scale('+bloom+')')
+ }
+ duet.querySelectorAll('.reward').forEach((el,i)=>{
+  const u=ease(t,8.4+i*.13,10.8+i*.13)
+  pose(el,'translate('+(cx-40-u*(70+i*31))+' '+(cy-102-145*Math.sin(u*Math.PI)+i*9)+') scale('+(Math.sin(u*Math.PI)*.61)+') rotate('+(u*300)+')')
+ })
+}
+function texting(t){
+ const turn=Math.min(3,Math.floor(t/2.9)),phase=t-turn*2.9
+ const typing=phase<1.25
+ const typingBubble=$('.typing')
+ typingBubble.style.opacity=typing?1:0
+ pose(typingBubble,'translate('+(turn%2?532:368)+' 320)')
+ typingBubble.querySelectorAll('ellipse').forEach((dot,i)=>pose(dot,'translate(0 '+5*Math.sin(t*11+i*2)+')'))
+ duet.querySelectorAll('.mobile').forEach((phone,i)=>{
+  const d=i?-1:1,x=450-d*268,active=turn%2===i&&typing
+  const lift=ease(t,0,.64)
+  const receive=turn%2!==i?Math.sin(Math.PI*ease(phase,1.48,1.94)):0
+  const ping=receive*Math.sin(phase*42)
+  // A short burst, a reading pause and a final tap to send.
+  const taps=[0,0]
+  if(active){
+   const beats=turn%2?[.07,.28,.47,.82,1.15]:[.06,.22,.42,.63,.93,1.16]
+   beats.forEach((at,j)=>{
+    const key=(j+turn)%2
+    taps[key]=Math.max(taps[key],1-ease(Math.abs(phase-at),.01,.133))
+   })
+  }
+  const balance=taps[0]-taps[1]
+  const px=x+d*3+ping*1.6+balance*.9
+  const py=304-16*lift+Math.sin(t*3+i)*1.8+receive*2+Math.max(...taps)*1.4
+  const angle=d*2+Math.sin(t*2+i)+ping*2+balance*1.6
+  const p=puppets[i]
+  act(p,x,0,t,0,4+lift*3+receive*2+balance*.55)
+  holdPhone(p,phone,x,px,py,angle,taps)
+ })
+ duet.querySelectorAll('.chat').forEach((bubble,i)=>{
+  const u=ease(t,i*2.9+1.22,i*2.9+1.72)
+  const up=ease(t,i*2.9+4.12,i*2.9+4.62)
+  const gone=ease(t,i*2.9+7.02,i*2.9+7.52)
+  const dir=i%2?1:-1
+  pose(bubble,'translate('+(450+dir*mix(268,20,u))+' '+(mix(265,188,u)-76*(up+gone))+') scale('+(u*(1-gone))+')')
+ })
+}
+function renderCast(t){
+ if(page===2)texting(t)
+ else if(page===1||page===3)exchange(t)
+ else for(const p of puppets)perform(p,t)
+ trackCaptions(t)
+}
+
+</script><script>const captions=[
+ ['Toby','Phoebe'],['Toby','Phoebe'],['Actually faraway'],
+ ["It's the thought that counts"],['Last Christmas','Another Year'],['31','29']
+]
+const jokes=$('#jokes')
+const tips=[]
+let layout
+function setupCaptions(n){
+ const labels=captions[n]
+ jokes.innerHTML=labels.map((label,i)=>'<b class="sticker s'+i+'"><span>'+label+'</span></b>').join('')+
+ '<svg aria-hidden="true">'+many(2,()=>'<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff9e5" stroke-width="7"/><path stroke="#382738" stroke-width="3"/></g>')+'</svg>'
+ tips.length=0
+ jokes.querySelectorAll('g').forEach(el=>tips.push([...el.children]))
+ measureCaptions()
+}
+function measureCaptions(){
+ const w=jokes.clientWidth,h=jokes.clientHeight
+ const shared=captions[page].length===1
+ const actors=puppets.map(p=>p.root.getBoundingClientRect())
+ const stage=duet.isConnected?duet.getBoundingClientRect():null
+ const refs=[...jokes.querySelectorAll('b')]
+ const top=stage?stage.top:actors[0].top
+ const unit=stage?stage.width/900:actors[0].width/300
+ const gap=Math.min(46,Math.max(24,h*.046))
+ const short=h<480&&w>h
+ const row=top-(stage?0:18*unit)-(short?33:gap+(stage?0:10))
+ layout={w,shared,refs,stage,actors,unit,row,short}
+}
+function trackCaptions(t){
+ const {w,shared,refs,stage,actors,unit,row,short}=layout
+ for(let i=0;i<2;i++){
+  const dir=i?-1:1
+  const p=puppets[i],a=actors[i]
+  const x=stage?stage.left+(Number(p.root.getAttribute('x'))+150)*unit:a.left+a.width/2
+  const y=stage?stage.top+(Number(p.root.getAttribute('y'))+14)*unit:a.top+(-Math.abs(Math.sin(t*4.6+(i?1.45:0)))*36+12)*unit
+  const tag=refs[shared?0:i]
+  const offset=short?47:Math.min(65,w*.092)
+  const tx=shared?w/2:Math.max(w*.16,Math.min(w*.84,x-dir*(stage?offset:0)))
+  if(!shared||!i)tag.style.transform='translate('+tx+'px,'+row+'px) translate(-50%,-50%)'
+  const sx=shared?w/2-dir*Math.min(w*.115,70):tx-dir*8
+  const sy=row+8
+  const ex=x-dir*unit*(shared? -39:stage?42:0),ey=y
+  const dx=ex-sx,dy=ey-sy
+  const cx=ex-dx*.32-dir*3,cy=ey-Math.max(10,dy*.58)
+  const theta=Math.atan2(ey-cy,ex-cx)
+  const size=short?6:Math.min(10,Math.max(7,dy*.33))
+  const wing=angle=>'L'+(ex-size*Math.cos(theta+angle))+' '+(ey-size*Math.sin(theta+angle))
+  const d='M'+sx+' '+sy+'Q'+cx+' '+cy+' '+ex+' '+ey+wing(.58)+'M'+ex+' '+ey+wing(-.58)
+  for(const el of tips[i])el.setAttribute('d',d)
+ }
+}
+function resizeCaptions(){if(layout){measureCaptions();trackCaptions(elapsed)}}
+window.addEventListener('resize',resizeCaptions)
+new ResizeObserver(resizeCaptions).observe(jokes)
+</script><script>const scenes=[
+ ['Happy Birthday,','Phoebe!'],
+ ['Make a wish!', 'Close your eyes and think of something you really want. I hope this is the year you get to say, “I did it!”'],
+ ['Our little chats','I love how a quick “hello” can turn into a long talk about absolutely nothing. Thanks for making ordinary days so much fun.'],
+ ['A little reminder','On the days when things feel hard, just send me a message. I’ll listen, cheer you on, or tell you a terrible joke. Your choice!'],
+ ['Merry Christmas!', 'I hope your Christmas is full of warm drinks, good food and people who make you laugh until your cheeks hurt.'],
+ ['Happy New Year!', 'Here’s to new adventures in 2027, more walks in the sunshine and another year of being good friends. Happy birthday, Phoebe!']
+]
+const audio=$('audio'),sound=$('#sound'),article=$('article'),nav=$('nav')
+const musicVolume=.15
+let fadeTimer
+// Some mobile browsers keep the element volume fixed. Use a gain node there.
+let context,gain
+try{audio.volume=0}catch{}
+function setLevel(value){
+ if(gain)gain.gain.value=value
+ else try{audio.volume=value}catch{}
+}
+function prepareMusic(){
+ if(!gain&&audio.volume!==0&&(window.AudioContext||window.webkitAudioContext)){
+  try{
+   context=new (window.AudioContext||window.webkitAudioContext)()
+   gain=context.createGain()
+   gain.gain.value=0
+   gain.connect(context.destination)
+   context.createMediaElementSource(audio).connect(gain)
+  }catch{gain=null}
+ }
+ if(context&&context.state!=='running')context.resume().catch(()=>{})
+}
+audio.addEventListener('playing',()=>{
+ clearInterval(fadeTimer)
+ const start=performance.now()
+ const initial=gain?gain.gain.value:audio.volume
+ fadeTimer=setInterval(()=>{
+  const progress=Math.min(1,(performance.now()-start)/2000)
+  setLevel(initial+(musicVolume-initial)*progress)
+  if(progress===1)clearInterval(fadeTimer)
+ },40)
+})
+audio.addEventListener('pause',()=>{
+ clearInterval(fadeTimer)
+ setLevel(0)
+})
+let page=0,chosen=false,timer
+function status(){
+ sound.lastElementChild.textContent=audio.paused?'Music off':'Music on'
+ sound.setAttribute('aria-label',(audio.paused?'Play':'Pause')+' The Show by Lenka')
+}
+function play(){prepareMusic();audio.play().catch(()=>sound.lastElementChild.textContent='Retry music')}
+audio.onplay=audio.onpause=status
+sound.onclick=()=>{chosen=true;audio.paused?play():audio.pause()}
+function confetti(){
+ const holder=$('#flakes')
+ holder.replaceChildren()
+ for(let i=0;i<(innerWidth<600?29:65);i++){
+  const dot=document.createElement('i'), snow=page===4
+  dot.style.cssText=`left:${Math.random()*98}%;width:8px;height:${snow?8:15}px;background:${snow?'white':[red,gold,ivory,green,'#f698bc'][i%5]};border-radius:${snow?'50%':'1px'};animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*2}s`
+  holder.append(dot)
+ }
+}
+const icon=d=>`<svg width="18" height="18" viewBox="0 0 20 20">${d}</svg>`
+function scene(n){
+ page=n
+ elapsed=0
+ $('main').dataset.act=n
+ const prop=$('.prop')
+ prop.innerHTML=paper(props[n])
+ setupAction(n)
+ prop.classList.remove('arrive')
+ void prop.getBoundingClientRect()
+ prop.classList.add('arrive')
+ clearInterval(timer)
+ $('#flakes').replaceChildren()
+ $('main').classList.toggle('playing',!!page)
+ const [title,wish]=scenes[n]
+ article.innerHTML=n?`<small>ACT 0${page} / 05</small><h2>${title}</h2><p>${wish}</p>`:`<h1>${title}<strong>${wish}</strong></h1>`
+ article.classList.remove('enter')
+ void article.offsetWidth
+ article.classList.add('enter')
+ nav.innerHTML=(n?`<button class="back" aria-label="Previous scene">${icon(line('M16 10H3L9 4M3 10L9 16',ivory,2.5))}</button>`:'')+
+ `<button class="next">${n===0?icon(path('M4 2L18 10 4 18Z',ivory))+' Start the show':n===5?'Replay show':'Next '+icon(line('M3 10H17L11 4M17 10L11 16',ivory,2.5))}</button>`
+ if(n) $('.back').onclick=()=>scene(n-1)
+ $('.next').onclick=()=>{
+  if(!n){setRunning(true);if(!chosen)play()}
+  scene(n===5?1:n+1)
+ }
+ setupCaptions(n)
+ renderCast(0)
+ if(n)confetti()
+ if(n===4)timer=setInterval(()=>{if(running)confetti()},9000)
+}
+
+
+// Joint angles are in degrees. Compute string endpoints in the puppet's own viewBox.
+const puppets=Array.from(document.querySelectorAll('.actor'),(root,index)=>{
+ const all=s=>Array.from(root.querySelectorAll(s))
+ return {root,dir:index?-1:1,body:root.querySelector('.bob'),head:root.querySelector('.face'),
+  eyes:all('.pupil'),arms:all('.arm'),elbows:all('.elbow'),wrists:all('.wrist'),legs:all('.leg'),strings:all('.ropes path')}
+})
+const pose=(el,t)=>el.setAttribute('transform',t)
+const rad=Math.PI/180
+function perform(p,t){
+ const d=p.dir,beat=t*4.6+(d<0?1.45:0),step=Math.sin(beat)
+ const jump=Math.abs(step),dance=page===5||page===0
+ const nod=step*5
+ const shift=d*(Math.sin(beat*.5)*11)
+ const lift=-(dance?36:15)*jump
+ const tilt=step*4
+ const faceAngle=nod
+ pose(p.body,'translate('+shift+' '+lift+') rotate('+tilt+' 150 275)')
+ pose(p.head,'rotate('+faceAngle+' 0 63)')
+ const blink=(t+(d<0?.7:0))%3.2
+ for(const eye of p.eyes)pose(eye,'scale(1 '+(blink<.16?.1+Math.abs(blink-.08)*11:1)+')')
+ function string(i,x,y){
+  const a=tilt*rad
+  const endX=150+shift+x*Math.cos(a)-(y-275)*Math.sin(a)
+  const endY=275+lift+x*Math.sin(a)+(y-275)*Math.cos(a)
+  p.strings[i].setAttribute('d','M'+endX+' -750V'+endY)
+ }
+ for(let i=0;i<2;i++){
+  const side=i?1:-1,inside=side===d
+  const a=(faceAngle+d*6)*rad
+  string(i,side*45*Math.cos(a)+120*Math.sin(a),199+side*45*Math.sin(a)-120*Math.cos(a))
+  let shoulder=inside?62+step*9:21-step*10
+  let elbow=inside?87+Math.sin(beat*2)*15:12+jump*8
+  if(page===4){shoulder=60+step*side*31;elbow=66+step*side*21}
+  if(page===5){shoulder=74+step*side*25;elbow=72+step*16}
+  pose(p.arms[i],'translate('+side*51+' 258) rotate('+(-side*shoulder)+')')
+  pose(p.elbows[i],'translate(0 58) rotate('+(-side*elbow)+')')
+  p.wrists[i].firstElementChild.style.opacity=1
+  p.wrists[i].lastElementChild.style.opacity=0
+  pose(p.wrists[i],'translate(0 49) rotate('+(side*step*9)+')')
+  pose(p.legs[i],'rotate('+(side*step*(dance?23:10)-6)+')')
+  const b=shoulder*rad,c=(shoulder+elbow)*rad
+  string(i+2,side*(51+58*Math.sin(b)+49*Math.sin(c)),258+58*Math.cos(b)+49*Math.cos(c))
+ }
+}
+let elapsed=0,last=0,running=true
+function setRunning(value){
+ running=value
+ $('main').classList.toggle('paused',!running)
+ $('#motion').innerHTML=icon(path(running?'M4 3H8V17H4Z M12 3H16V17H12Z':'M4 2L18 10 4 18Z',ivory))
+ $('#motion').title=running?'Pause animation':'Play animation'
+ $('#motion').setAttribute('aria-label',$('#motion').title)
+ last=performance.now()
+}
+$('#motion').onclick=()=>setRunning(!running)
+function frame(now){
+ if(running && now-last>=1000/61){
+  elapsed+=Math.max(0,Math.min(100,now-last))/1000
+  if(page>0&&page<5&&elapsed>=12)scene(page+1)
+  renderCast(elapsed)
+  last=now
+ }
+ requestAnimationFrame(frame)
+}
+setRunning(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+scene(0)
+requestAnimationFrame(frame)
+
+</script>
+</html>
